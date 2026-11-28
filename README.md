@@ -44,7 +44,8 @@ All pages share **Year, Branch and Loan Type slicers** that stay in sync across 
 - Meaningful colours: red = high risk / overdue, green = low risk / paid, grey = unknown
 - Page navigation sidebar, synced slicers and conditional formatting
 
-## How to Open
+## Author
 
-1. Download `Bank_Loan_Risk_Analysis.pbix`
-2. Open it in **Power BI Desktop**
+**Lashini Sameesha**  
+B.Sc. (Physical Science) graduate, Statistics and Mathematics, University of Sri Jayewardenepura.  
+Interested in Business Intelligence and Data Analytics.
